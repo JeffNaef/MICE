@@ -1,0 +1,11 @@
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.3
+pandas>=2.0
+joblib>=1.3
+matplotlib>=3.8
+seaborn>=0.13
+tqdm
+jupyter
+pytest
+# optional: nlopt (only for NMMIPW(solver="cobyla")), torch (only to compare with the original code in the tests)
